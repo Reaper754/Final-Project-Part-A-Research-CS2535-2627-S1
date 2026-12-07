@@ -46,29 +46,29 @@ Replace the bracketed placeholders in each section with your research. Your desc
 
 Libraries that help programmers process, analyze, interpret, or visually represent data. These may be used to identify patterns, create graphs, calculate statistics, or communicate information.
 
-### Library 1: [Library name]
+### Library 1: [Pandas]
 
-**Description:** [Explain what the library does and identify a specific capability.]
+**Description:** [Pandas is a high level building block for doing practical and real world data analysis. It aims to become the most powerful and felixble open source data analysis/manipulation tool for any language.3]
 
-**Example application:** [Describe a practical way that the library could be used.]
+**Example application:** [An example of the applications for this library is using it to plot and create data in real time while the program runs. This would be useful for companies that want to monitor items sold or internet traffic.]
 
-**Source:** [Link to your research source.]
+**Source:** [https://pandas.pydata.org]
 
-### Library 2: [Library name]
+### Library 2: [Plotly]
 
-**Description:** [Explain what the library does and identify a specific capability.]
+**Description:** [It is an open source library that is powered by AI to help users create interactive applications fast. ]
 
-**Example application:** [Describe a practical way that the library could be used.]
+**Example application:** [Applications of this is that it is a useful tool for beginners to use. Since it is AI powered it is beginner friendly and easy to use. That makes it the perfect library for small indie teams or solo developers to use.]
 
-**Source:** [Link to your research source.]
+**Source:** [https://plotly.com]
 
-### Library 3: [Library name]
+### Library 3: [Seaborn]
 
-**Description:** [Explain what the library does and identify a specific capability.]
+**Description:** [It is an open source library that specializes in plotting dataframes and arrays in python.]
 
-**Example application:** [Describe a practical way that the library could be used.]
+**Example application:** [An application of this library is that it is easy to use and can plot and graph large amounts of data. Making it useful for large corporations that have lots of data that needs to be graphed.]
 
-**Source:** [Link to your research source.]
+**Source:** [https://seaborn.pydata.org]
 
 ## Category 2: 3D Rendering and Physics
 
