@@ -74,13 +74,13 @@ Libraries that help programmers process, analyze, interpret, or visually represe
 
 Libraries that allow programmers to create and render three-dimensional scenes, manipulate 3D objects, or simulate physical behaviour such as gravity, collisions, forces, and motion.
 
-### Library 1: [Library name]
+### Library 1: [Panda3D]
 
-**Description:** [Explain what the library does and identify a specific capability.]
+**Description:** [A different Panda software that specializes as a 3D game engine. It is open source and has a massive amount of documentation for help learning. It is also free]
 
-**Example application:** [Describe a practical way that the library could be used.]
+**Example application:** [Since it is free, open source, and has a community that can answer questions or help fix issues (similar to stack overflow), it is a great starting library for new coders or indie developers. ]
 
-**Source:** [Link to your research source.]
+**Source:** [https://www.panda3d.org]
 
 ### Library 2: [Library name]
 
